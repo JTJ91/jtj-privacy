@@ -12,8 +12,8 @@
     <aside class="toc"><h2>目次</h2><nav aria-label="目次"><a href="#local-data">端末に保存する情報</a><a href="#notifications">通知と端末機能</a><a href="#ads">広告とプライバシー設定</a><a href="#purchases">広告削除の購入</a><a href="#deletion">保存・バックアップ・削除</a><a href="#protection">保護と外部サービス</a><a href="#contact">お問い合わせと変更</a></nav></aside>
     <main id="content">
       <h1>Muljuja プライバシーポリシー</h1>
-      <p class="intro">本ポリシーは、JTJが提供するMuljuja（물주자）に適用されます。Androidパッケージ名は <span>com.muljueosseoyo.app</span> です。</p>
-      <div class="meta"><span>開発者：JTJ</span><span>施行日・最終更新日：<time datetime="2026-11-26">2026年11月26日</time></span><a href="mailto:jtaejuwork@gmail.com">jtaejuwork@gmail.com</a></div>
+      <p class="intro">本ポリシーは、JTJが提供するMuljuja（물주자）に適用されます。Androidパッケージ名は <span>com.jtj.muljuja</span> です。</p>
+      <div class="meta"><span>開発者：JTJ</span><span>施行日：<time datetime="2026-11-26">2026年11月26日</time></span><span>最終更新日：<time datetime="2026-12-11">2026年12月11日</time></span><a href="mailto:jtaejuwork@gmail.com">jtaejuwork@gmail.com</a></div>
       <p class="overview">Muljujaは観葉植物と水やり予定を管理するアプリです。植物と水やりの記録は端末に保存され、会員登録・ログイン・開発者サーバーによる同期はありません。広告と広告削除の購入にはGoogleサービスによる情報処理が伴います。Androidのバックアップと端末移行は以下で説明します。</p>
       <section id="local-data"><h2>端末に保存する情報と目的</h2>
         <ul><li><strong>植物情報：</strong>ニックネーム、種類、栽培開始日、最終水やり日、間隔、量、次回予定日を端末内のSQLiteに保存し、植物管理と予定の計算に使います。</li><li><strong>水やり・通知の記録：</strong>日付・量、取り消し用の以前の予定と取り消し状態、翌日の再通知、通知処理の状態を保存し、履歴・予定の復元・重複防止に使います。</li><li><strong>表示・設定：</strong>植物の位置、鉢の形と色、庭の動き、通知時刻・有効状態・権限確認の状態を保存します。端末の言語と現地時刻を参照し、言語・日付・昼夜を表示します。</li><li><strong>購入確認：</strong>Google Playの購入情報と署名付きレシートで広告削除の権利を確認します。検証済みレシートのコピーはバックアップ対象外の領域に保存します。</li></ul>
@@ -28,11 +28,13 @@
         <p>Google Mobile Ads SDKは広告配信・測定、分析、不正防止・セキュリティのため、次の情報を収集・共有します。</p>
         <ul><li>IPアドレスと、それから推定できるおおよその位置。</li><li>アプリ起動、広告タップなどのアプリ・広告の操作情報。</li><li>起動時間、フリーズ頻度、消費電力などの性能・診断情報。</li><li>Android広告ID、アプリセットIDなどの識別子、および該当する場合はアカウント関連の識別子。</li></ul>
         <p>詳しくは<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=ja">GoogleのSDKデータ開示</a>をご覧ください。GPS権限がなくてもこれらの処理が生じることがあります。</p>
+        <p>Googleは、広告の配信や効果測定、該当する場合は広告のパーソナライズにこの情報を使用します。広告設定や利用者の選択に応じて、広告ID、広告の閲覧・クリックなどの情報が、広告の配信や効果測定のために広告主や広告技術パートナーと共有されることがあります。詳しくは<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Googleによる広告データの利用方法</a>をご覧ください。</p>
         <p>Google User Messaging Platform（UMP）で同意状態を確認し、地域やサービス設定に応じたフォームを表示します。許可された場合に広告をリクエストし、SDKが要求する場合はメニューに「広告のプライバシー設定」を表示します。フォームとAndroidの広告設定で選択を管理できます。選択を変更した後も、広告・測定・セキュリティに必要な一部処理が続く場合があります。</p>
         <p>広告削除の権利を確認すると、新しいバナーリクエストを停止し、広告領域を取り除きます。購入してもGoogleが既に保管する情報は削除されません。</p>
       </section>
       <section id="purchases"><h2>Google Playでの広告削除購入</h2>
         <p>広告削除は一回限りの非消費型購入です。決済と支払方法はGoogle Playが処理し、アプリはカード番号や決済パスワードを入力・保存しません。</p>
+        <p>Googleは、支払い方法や取引情報（購入日時・金額など）を決済・払い戻しの処理と不正防止に使用します。必要に応じて、決済に関与する金融機関や決済サービス提供事業者と情報を共有することがあります。購入を承認する必要があるときは、アプリがその購入トークンをGoogle Playに送信します。詳しくは<a href="https://payments.google.com/legaldocument?family=0.privacynotice&amp;hl=ja">Google Paymentsプライバシーに関するお知らせ</a>をご覧ください。</p>
         <p>商品・パッケージ、購入状態、購入トークン、レシートと署名を処理して署名と承認を確認します。検証済みレシートと署名はバックアップ対象外の領域に保存し、オフラインの権利確認に使います。開発者の検証サーバーには送信しません。</p>
         <p>起動・アプリへの復帰・「購入を復元」で現在の購入を照会します。アプリデータを削除しても購入は取り消されません。再インストール・機種変更後は同じ購入アカウントで復元できます。返金・権利取り消しは次の正常な照会で反映され、購入管理にはGoogle Playの手続きが適用されます。</p>
       </section>
